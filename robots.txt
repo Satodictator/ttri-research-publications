@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://Satodictator.github.io/ttri-research-publications/sitemap.xml
